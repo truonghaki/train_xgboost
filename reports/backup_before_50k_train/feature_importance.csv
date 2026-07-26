@@ -1,0 +1,47 @@
+feature,importance
+psh_flag_number,0.13879456
+fin_flag_number,0.13437279
+UDP,0.0960007
+ICMP,0.09119632
+syn_flag_number,0.09029443
+HTTP,0.08999798
+Weight,0.05854556
+Number,0.04123496
+fin_count,0.030507581
+ack_count,0.027051594
+IAT,0.02383296
+Protocol Type,0.02313802
+rst_flag_number,0.012262629
+Tot size,0.011234739
+Header_Length,0.010002148
+AVG,0.009963994
+Tot sum,0.009358509
+ack_flag_number,0.009044568
+Min,0.008921026
+flow_duration,0.007579898
+HTTPS,0.0072383494
+Rate,0.007045936
+rst_count,0.0069426782
+Std,0.006699722
+syn_count,0.006645547
+TCP,0.005909358
+urg_count,0.005436696
+Variance,0.005147079
+Max,0.00491862
+Radius,0.004794723
+Magnitue,0.004713984
+Srate,0.00436009
+Duration,0.0038762905
+Covariance,0.0029359923
+cwr_flag_number,0.0
+ece_flag_number,0.0
+Drate,0.0
+DNS,0.0
+ARP,0.0
+DHCP,0.0
+SSH,0.0
+IRC,0.0
+SMTP,0.0
+Telnet,0.0
+IPv,0.0
+LLC,0.0

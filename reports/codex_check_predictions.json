@@ -1,0 +1,332 @@
+[
+  {
+    "row_index": 0,
+    "attack_type": "DDoS-SynonymousIP_Flood",
+    "risk_level": "Critical",
+    "confidence": 0.9999912977218628,
+    "abnormal_feature_count": 1,
+    "explanation": {
+      "explainability_method": "shap",
+      "top_model_features": [
+        {
+          "feature": "IAT",
+          "importance": 5.33430290222168
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 4.472847938537598
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.5002090930938721
+        },
+        {
+          "feature": "Tot size",
+          "importance": 0.44201263785362244
+        },
+        {
+          "feature": "Magnitue",
+          "importance": 0.3569338023662567
+        },
+        {
+          "feature": "Rate",
+          "importance": 0.3284609317779541
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.2613537311553955
+        },
+        {
+          "feature": "Number",
+          "importance": 0.22198894619941711
+        },
+        {
+          "feature": "Header_Length",
+          "importance": 0.18117755651474
+        },
+        {
+          "feature": "Weight",
+          "importance": 0.12719285488128662
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Variance",
+          "value": 0.0,
+          "benign_median": 0.8999999761581421,
+          "robust_distance": 8.999997615814777
+        }
+      ]
+    }
+  },
+  {
+    "row_index": 1,
+    "attack_type": "Mirai-greeth_flood",
+    "risk_level": "Critical",
+    "confidence": 0.9999955892562866,
+    "abnormal_feature_count": 3,
+    "explanation": {
+      "explainability_method": "shap",
+      "top_model_features": [
+        {
+          "feature": "IAT",
+          "importance": 4.765702724456787
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 4.746233940124512
+        },
+        {
+          "feature": "Header_Length",
+          "importance": 1.0654250383377075
+        },
+        {
+          "feature": "Max",
+          "importance": 0.9451130032539368
+        },
+        {
+          "feature": "Number",
+          "importance": 0.4196622967720032
+        },
+        {
+          "feature": "Tot size",
+          "importance": 0.2737436592578888
+        },
+        {
+          "feature": "Min",
+          "importance": 0.23748213052749634
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.23503229022026062
+        },
+        {
+          "feature": "AVG",
+          "importance": 0.18802525103092194
+        },
+        {
+          "feature": "Weight",
+          "importance": 0.14188127219676971
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Min",
+          "value": 592.0,
+          "benign_median": 66.0,
+          "robust_distance": 25.288457828161118
+        },
+        {
+          "feature": "Protocol Type",
+          "value": 47.0,
+          "benign_median": 7.099999904632568,
+          "robust_distance": 18.13636525209299
+        },
+        {
+          "feature": "Variance",
+          "value": 0.0,
+          "benign_median": 0.8999999761581421,
+          "robust_distance": 8.999997615814777
+        }
+      ]
+    }
+  },
+  {
+    "row_index": 2,
+    "attack_type": "DDoS-TCP_Flood",
+    "risk_level": "Critical",
+    "confidence": 0.9999915361404419,
+    "abnormal_feature_count": 1,
+    "explanation": {
+      "explainability_method": "shap",
+      "top_model_features": [
+        {
+          "feature": "IAT",
+          "importance": 6.083507537841797
+        },
+        {
+          "feature": "Header_Length",
+          "importance": 3.1532249450683594
+        },
+        {
+          "feature": "Number",
+          "importance": 0.7276989817619324
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.37630653381347656
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.32240450382232666
+        },
+        {
+          "feature": "Tot size",
+          "importance": 0.234779953956604
+        },
+        {
+          "feature": "Variance",
+          "importance": 0.21282535791397095
+        },
+        {
+          "feature": "Tot sum",
+          "importance": 0.2037246972322464
+        },
+        {
+          "feature": "Weight",
+          "importance": 0.17375457286834717
+        },
+        {
+          "feature": "Min",
+          "importance": 0.16219177842140198
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Variance",
+          "value": 0.019999999552965164,
+          "benign_median": 0.8999999761581421,
+          "robust_distance": 8.79999766796883
+        }
+      ]
+    }
+  },
+  {
+    "row_index": 3,
+    "attack_type": "DDoS-UDP_Flood",
+    "risk_level": "Critical",
+    "confidence": 0.9999855756759644,
+    "abnormal_feature_count": 4,
+    "explanation": {
+      "explainability_method": "shap",
+      "top_model_features": [
+        {
+          "feature": "IAT",
+          "importance": 3.6789302825927734
+        },
+        {
+          "feature": "Tot size",
+          "importance": 2.3652758598327637
+        },
+        {
+          "feature": "Magnitue",
+          "importance": 1.650481104850769
+        },
+        {
+          "feature": "Rate",
+          "importance": 1.0030499696731567
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 0.7207608819007874
+        },
+        {
+          "feature": "Header_Length",
+          "importance": 0.4928746223449707
+        },
+        {
+          "feature": "Weight",
+          "importance": 0.4861970841884613
+        },
+        {
+          "feature": "Variance",
+          "importance": 0.3889833390712738
+        },
+        {
+          "feature": "AVG",
+          "importance": 0.35270705819129944
+        },
+        {
+          "feature": "Number",
+          "importance": 0.2686716318130493
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Rate",
+          "value": 19365.30078125,
+          "benign_median": 55.14961242675781,
+          "robust_distance": 373.7709998911258
+        },
+        {
+          "feature": "Srate",
+          "value": 19365.30078125,
+          "benign_median": 55.14961242675781,
+          "robust_distance": 373.7709998911258
+        },
+        {
+          "feature": "Variance",
+          "value": 0.0,
+          "benign_median": 0.8999999761581421,
+          "robust_distance": 8.999997615814777
+        },
+        {
+          "feature": "Protocol Type",
+          "value": 17.0,
+          "benign_median": 7.099999904632568,
+          "robust_distance": 4.500000433488363
+        }
+      ]
+    }
+  },
+  {
+    "row_index": 4,
+    "attack_type": "DoS-TCP_Flood",
+    "risk_level": "High",
+    "confidence": 0.9999955892562866,
+    "abnormal_feature_count": 1,
+    "explanation": {
+      "explainability_method": "shap",
+      "top_model_features": [
+        {
+          "feature": "IAT",
+          "importance": 6.020442008972168
+        },
+        {
+          "feature": "Magnitue",
+          "importance": 1.4712580442428589
+        },
+        {
+          "feature": "Weight",
+          "importance": 1.3157157897949219
+        },
+        {
+          "feature": "Header_Length",
+          "importance": 1.218180537223816
+        },
+        {
+          "feature": "Number",
+          "importance": 0.7169924378395081
+        },
+        {
+          "feature": "Variance",
+          "importance": 0.49401405453681946
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.48388639092445374
+        },
+        {
+          "feature": "Tot size",
+          "importance": 0.2995743155479431
+        },
+        {
+          "feature": "Min",
+          "importance": 0.23754936456680298
+        },
+        {
+          "feature": "AVG",
+          "importance": 0.20656625926494598
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Variance",
+          "value": 0.0,
+          "benign_median": 0.8999999761581421,
+          "robust_distance": 8.999997615814777
+        }
+      ]
+    }
+  }
+]

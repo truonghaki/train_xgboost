@@ -1,0 +1,20 @@
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-24T10:21:26.654541+00:00] 127.0.0.1 DoS-TCP_Flood High confidence=0.2169 requests=56.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-24T10:22:04.825368+00:00] 127.0.0.1 DoS-TCP_Flood High confidence=0.2169 requests=56.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-24T10:22:15.914174+00:00] 127.0.0.1 DoS-TCP_Flood High confidence=0.2169 requests=56.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-24T10:22:51.197632+00:00] 127.0.0.1 DoS-TCP_Flood High confidence=0.2169 requests=56.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-24T10:29:35.917963+00:00] 127.0.0.1 DoS-TCP_Flood High confidence=0.2169 requests=56.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-25T13:58:48.441670+00:00] 127.0.0.1 DoS-TCP_Flood Medium confidence=0.2233 requests=41.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-06-25T13:58:59.483323+00:00] 127.0.0.1 DoS-TCP_Flood Medium confidence=0.2233 requests=41.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-07-14T03:42:53.778176+00:00] 127.0.0.1 DoS-HTTP_Flood Critical confidence=0.8782 requests=55.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-07-14T03:43:06.332693+00:00] 127.0.0.1 DoS-HTTP_Flood Critical confidence=0.8782 requests=55.0
+Monitoring C:\Users\Admin\Music\Downloads\security_xgboost\logs\raw_requests.jsonl every 2.0s. Press Ctrl+C to stop.
+[2026-07-14T03:43:38.350070+00:00] 127.0.0.1 DoS-HTTP_Flood Critical confidence=0.8782 requests=55.0

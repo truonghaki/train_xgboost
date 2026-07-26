@@ -1,0 +1,282 @@
+[
+  {
+    "row_index": 0,
+    "attack_type": "DDoS-SynonymousIP_Flood",
+    "risk_level": "Critical",
+    "confidence": 0.9959945678710938,
+    "abnormal_feature_count": 0,
+    "explanation": {
+      "top_model_features": [
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.1435771882534027
+        },
+        {
+          "feature": "ICMP",
+          "importance": 0.10965902358293533
+        },
+        {
+          "feature": "HTTP",
+          "importance": 0.0916743353009224
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.07851766049861908
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.07090102881193161
+        },
+        {
+          "feature": "UDP",
+          "importance": 0.06624987721443176
+        },
+        {
+          "feature": "Number",
+          "importance": 0.0591730996966362
+        },
+        {
+          "feature": "Duration",
+          "importance": 0.05095123127102852
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 0.041206881403923035
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.03854789584875107
+        }
+      ],
+      "abnormal_features_vs_benign": []
+    }
+  },
+  {
+    "row_index": 1,
+    "attack_type": "Mirai-greeth_flood",
+    "risk_level": "Critical",
+    "confidence": 0.9957365989685059,
+    "abnormal_feature_count": 2,
+    "explanation": {
+      "top_model_features": [
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.1435771882534027
+        },
+        {
+          "feature": "ICMP",
+          "importance": 0.10965902358293533
+        },
+        {
+          "feature": "HTTP",
+          "importance": 0.0916743353009224
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.07851766049861908
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.07090102881193161
+        },
+        {
+          "feature": "UDP",
+          "importance": 0.06624987721443176
+        },
+        {
+          "feature": "Number",
+          "importance": 0.0591730996966362
+        },
+        {
+          "feature": "Duration",
+          "importance": 0.05095123127102852
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 0.041206881403923035
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.03854789584875107
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Protocol Type",
+          "value": 47.0,
+          "benign_median": 6.0,
+          "robust_distance": 18.63636525209299
+        },
+        {
+          "feature": "Min",
+          "value": 592.0,
+          "benign_median": 66.0,
+          "robust_distance": 11.21535144747829
+        }
+      ]
+    }
+  },
+  {
+    "row_index": 2,
+    "attack_type": "DDoS-TCP_Flood",
+    "risk_level": "Critical",
+    "confidence": 0.9971973896026611,
+    "abnormal_feature_count": 0,
+    "explanation": {
+      "top_model_features": [
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.1435771882534027
+        },
+        {
+          "feature": "ICMP",
+          "importance": 0.10965902358293533
+        },
+        {
+          "feature": "HTTP",
+          "importance": 0.0916743353009224
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.07851766049861908
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.07090102881193161
+        },
+        {
+          "feature": "UDP",
+          "importance": 0.06624987721443176
+        },
+        {
+          "feature": "Number",
+          "importance": 0.0591730996966362
+        },
+        {
+          "feature": "Duration",
+          "importance": 0.05095123127102852
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 0.041206881403923035
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.03854789584875107
+        }
+      ],
+      "abnormal_features_vs_benign": []
+    }
+  },
+  {
+    "row_index": 3,
+    "attack_type": "DDoS-UDP_Flood",
+    "risk_level": "Critical",
+    "confidence": 0.9932760000228882,
+    "abnormal_feature_count": 1,
+    "explanation": {
+      "top_model_features": [
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.1435771882534027
+        },
+        {
+          "feature": "ICMP",
+          "importance": 0.10965902358293533
+        },
+        {
+          "feature": "HTTP",
+          "importance": 0.0916743353009224
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.07851766049861908
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.07090102881193161
+        },
+        {
+          "feature": "UDP",
+          "importance": 0.06624987721443176
+        },
+        {
+          "feature": "Number",
+          "importance": 0.0591730996966362
+        },
+        {
+          "feature": "Duration",
+          "importance": 0.05095123127102852
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 0.041206881403923035
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.03854789584875107
+        }
+      ],
+      "abnormal_features_vs_benign": [
+        {
+          "feature": "Protocol Type",
+          "value": 17.0,
+          "benign_median": 6.0,
+          "robust_distance": 5.000000433488363
+        }
+      ]
+    }
+  },
+  {
+    "row_index": 4,
+    "attack_type": "DoS-TCP_Flood",
+    "risk_level": "High",
+    "confidence": 0.9939417839050293,
+    "abnormal_feature_count": 0,
+    "explanation": {
+      "top_model_features": [
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.1435771882534027
+        },
+        {
+          "feature": "ICMP",
+          "importance": 0.10965902358293533
+        },
+        {
+          "feature": "HTTP",
+          "importance": 0.0916743353009224
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.07851766049861908
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.07090102881193161
+        },
+        {
+          "feature": "UDP",
+          "importance": 0.06624987721443176
+        },
+        {
+          "feature": "Number",
+          "importance": 0.0591730996966362
+        },
+        {
+          "feature": "Duration",
+          "importance": 0.05095123127102852
+        },
+        {
+          "feature": "Protocol Type",
+          "importance": 0.041206881403923035
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.03854789584875107
+        }
+      ],
+      "abnormal_features_vs_benign": []
+    }
+  }
+]
